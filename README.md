@@ -1,75 +1,120 @@
-# FRANK WORLD STUDIOS
+# 🚀 FRANK WORLD STUDIOS
 
-### Independent Game Development & Artificial Intelligence
+**Founder — Shamar Porter**
+📍 Cleveland, Ohio
 
-**Founder:** Shamar Porter  
-**Location:** Cleveland, Ohio, USA
+Independent game developer and AI software creator
+building virtual worlds, intelligent assistants
+and mobile creative applications.
 
-I'm an independent developer building interactive
-3D games, AI assistants and mobile creative tools
-using AI-assisted development workflows.
+Developed primarily using a smartphone and
+AI-assisted programming.
 
-## 🎮 Projects
+---
 
-### Frank World
-An interactive 3D environment exploring character
-customization, virtual worlds and intelligent NPCs.
+## 🤖 Frank World — Virtual Headquarters
 
-Status: Active development
+### Version 0.54 | Active Development
 
-### Life Unlocked
+An interactive virtual headquarters designed
+to manage digital employees, projects and
+business operations.
+
+![Frank World HQ](Frank-World.gif)
+
+### Current Features
+
+- Five specialized virtual employees
+- Interactive workstations
+- Task assignment system
+- Approval inbox
+- Project management
+- Memory system
+- Mobile-friendly interface
+
+### 🌎 Virtual Worlds & Market Lab
+
+![Frank World Tour](Frank-World-Tour.gif)
+
+- Explorable 3D environments
+- Character movement
+- Multiple accessible worlds
+- Simulated financial markets
+- Practice trading and risk controls
+
+Market Lab uses fictional prices and simulated funds.
+
+---
+
+## 🎮 Life Unlocked
+
 An open-world survival and life simulation game
-inspired by real-world neighborhoods in Ohio.
+inspired by real neighborhoods in Ohio.
 
-- 3D environment exploration
+![Life Unlocked](Life-Unlocked.gif)
+
+### Features
+
+- Open-world exploration
+- Character animations
 - Day and night cycles
 - Survival mechanics
-- Character animation
+- Interactive environments
 - Mobile gameplay
 
-Status: Playable prototype
+Status — Playable prototype
 
-### 🤖 Frank OS
-A personal AI assistant designed to support voice
-interaction, automation and everyday productivity.
+---
 
-Status: Working prototype
+## 🧠 Frank OS
 
-### 🎨 PanelForge Studio
-An Android creative application for comic creation,
+A personal AI assistant exploring voice
+interaction, automation and productivity.
+
+Status — Prototype
+
+## 🎨 PanelForge Studio
+
+An Android application for comic creation,
 digital tracing and animation.
 
-Status: Android prototype
+Status — Android prototype
 
-## Technology
+---
+
+## ⚙️ Technology
 
 - JavaScript
 - Python
-- WebGL
 - HTML5
+- WebGL
 - 3D GLB Assets
-- AI-Assisted Development
 - Android Development
+- AI-Assisted Programming
 
-## Planned Grok Integration
+---
 
+## 🧪 Planned Grok Integration
+
+- Autonomous digital employees
+- Intelligent task delegation
+- AI-powered research
 - Dynamic NPC conversations
-- AI-powered character behavior
-- Automated code testing
-- Voice-enabled AI assistants
-- Intelligent development automation
+- Voice interaction
+- Automated software testing
+- Persistent AI memory
+- Human-supervised business automation
+
+AI employee autonomy is currently planned
+and has not yet been implemented.
+
+---
 
 ## Our Mission
 
-To demonstrate what independent creators can
-accomplish using mobile hardware, artificial
+To build an independent technology and gaming
+studio that demonstrates what creators can
+accomplish with mobile devices, artificial
 intelligence and creative engineering.
-
-## Development Status
-
-Actively building and testing new experiences.
-
-This repository showcases development progress.
-Proprietary source code remains private.
 
 © 2027 Frank World Studios
